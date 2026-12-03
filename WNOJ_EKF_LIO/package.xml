@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>wnoj_ekf_lio</name>
+  <version>0.1.0</version>
+  <description>WNOJ-EKF LiDAR-Inertial Odometry</description>
+  <maintainer email="user@example.com">user</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>rosbag</depend>
+  <depend>sensor_msgs</depend>
+  <depend>livox_ros_driver</depend>
+</package>

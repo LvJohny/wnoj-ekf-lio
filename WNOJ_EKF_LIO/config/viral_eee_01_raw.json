@@ -1,0 +1,106 @@
+{
+  "_comment": "NTU VIRAL horizontal Ouster and VN100. Raw point offsets start at scan begin; the original ROS header anchors the scan end. IMU mounting translation is expressed in the Ouster frame.",
+  "lidar_dir": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/viral/eee_01_raw/lidar/os1_points",
+  "imu_path": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/viral/eee_01_raw/imu.bin",
+  "bag_path": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/viral/eee_01/eee_01/eee_01.bag",
+  "lidar_topic": "/os1_cloud_node1/points",
+  "imu_topic": "/imu/imu",
+  "lidar_type": "ouster",
+  "imu_convention": "flu",
+  "accel_input_unit": "ms2",
+  "output_dir": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/viral/eee_01_raw/wnoj_result",
+  "point_filter_num": 2,
+  "blind": 0.5,
+  "skip_scans": 0,
+  "max_scans": 0,
+  "pcd_save_en": false,
+  "filter_size_surf": 0.2,
+  "filter_size_map": 0.2,
+  "cube_len": 1000.0,
+  "det_range": 150.0,
+  "lidar_max_iter": 5,
+  "loop_rate": 1000.0,
+  "dewarp_en": true,
+  "Q_xy_jerk": 5.0,
+  "Q_z_jerk": 5.0,
+  "Q_ang_xy_jerk": 0.5,
+  "Q_ang_z_jerk": 0.5,
+  "prior_type": "wnoj",
+  "lidar_R_noise": 0.001,
+  "imu_enabled": true,
+  "imu_acc_xy_var": 0.1,
+  "imu_acc_z_var": 0.1,
+  "imu_gyro_xy_var": 1e-05,
+  "imu_gyro_z_var": 1e-05,
+  "grav_init_cov": 4.0,
+  "bias_est": false,
+  "Q_ba": 0.0001,
+  "Q_bg": 1e-05,
+  "bias_ba_cov": 0.01,
+  "bias_bg_cov": 0.0001,
+  "ext_est": false,
+  "imu_ext_R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "imu_ext_p": [
+    0.05,
+    0,
+    -0.055
+  ],
+  "imu_ext_R_cov": 0.01,
+  "imu_ext_p_cov": 0.01,
+  "lidar_time": {
+    "lt_header_ref": "end",
+    "lt_t_unit": "ns",
+    "lt_sort_by_time": true,
+    "lt_offsets_from_scan_start": true
+  },
+  "_source": {
+    "bag": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/viral/eee_01/eee_01/eee_01.bag",
+    "lidar_topic": "/os1_cloud_node1/points",
+    "imu_topic": "/imu/imu",
+    "raw_extraction": true,
+    "note": "values stored verbatim (FLU axes, m/s^2 accelerometer; conventions applied by the runner at load)",
+    "accel_input_unit": "ms2",
+    "lidar_scans": 3987,
+    "imu_samples": 153347,
+    "imu_non_monotonic_stamps": 0,
+    "empty_scans_skipped": 0,
+    "row_padding_stripped": false,
+    "point_t_range_ns": [
+      0.0,
+      100633862.0
+    ]
+  },
+  "point_fields": {
+    "x": {
+      "offset": 0,
+      "dtype": "f4"
+    },
+    "y": {
+      "offset": 4,
+      "dtype": "f4"
+    },
+    "z": {
+      "offset": 8,
+      "dtype": "f4"
+    },
+    "t": {
+      "offset": 20,
+      "dtype": "u4"
+    },
+    "intensity": {
+      "offset": 16,
+      "dtype": "f4"
+    }
+  },
+  "ext_fixed_en": true
+}

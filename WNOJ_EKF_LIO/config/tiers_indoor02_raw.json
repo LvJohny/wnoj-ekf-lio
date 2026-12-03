@@ -1,0 +1,114 @@
+{
+  "_comment": "WNOJ-LIO on FAST-LIO avia bags (Livox Avia CustomMsg, built-in IMU 200Hz). Noise from Avia datasheet via FAST-LIO avia.yaml.",
+  "lidar_dir": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/tiers/indoor02_raw/lidar/livox_points",
+  "imu_path": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/tiers/indoor02_raw/imu.bin",
+  "bag_path": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/tiers/indoor02_sauna_normal_2022-02-21-19-05-17.bag",
+  "lidar_topic": "/avia/livox/lidar",
+  "imu_topic": "/avia/livox/imu",
+  "lidar_type": "livox",
+  "imu_convention": "flu",
+  "accel_input_unit": "g",
+  "output_dir": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/tiers/indoor02_raw/wnoj_result",
+  "point_filter_num": 2,
+  "blind": 0.5,
+  "skip_scans": 0,
+  "max_scans": 0,
+  "pcd_save_en": false,
+  "filter_size_surf": 0.25,
+  "filter_size_map": 0.25,
+  "cube_len": 200.0,
+  "det_range": 60.0,
+  "lidar_max_iter": 3,
+  "loop_rate": 1000.0,
+  "dewarp_en": true,
+  "Q_xy_jerk": 5.0,
+  "Q_z_jerk": 5.0,
+  "Q_ang_xy_jerk": 0.5,
+  "Q_ang_z_jerk": 0.5,
+  "prior_type": "wnoj",
+  "lidar_R_noise": 0.03,
+  "imu_enabled": true,
+  "imu_acc_xy_var": 0.025,
+  "imu_acc_z_var": 0.025,
+  "imu_gyro_xy_var": 4e-06,
+  "imu_gyro_z_var": 4e-06,
+  "grav_init_cov": 4.0,
+  "bias_est": false,
+  "Q_ba": 0.0001,
+  "Q_bg": 1e-05,
+  "bias_ba_cov": 0.01,
+  "bias_bg_cov": 0.0001,
+  "ext_est": false,
+  "imu_ext_R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "imu_ext_p": [
+    0,
+    0,
+    0
+  ],
+  "imu_ext_R_cov": 0.01,
+  "imu_ext_p_cov": 0.01,
+  "lidar_time": {
+    "lt_header_ref": "start",
+    "lt_t_unit": "ns",
+    "lt_sort_by_time": true
+  },
+  "_source": {
+    "bag": "/mnt/j/wsl_share/wnoj-ekf-experiments/data/tiers/indoor02_sauna_normal_2022-02-21-19-05-17.bag",
+    "lidar_topic": "/avia/livox/lidar",
+    "imu_topic": "/avia/livox/imu",
+    "raw_extraction": true,
+    "note": "values stored verbatim (FLU axes, accelerometer in its native unit; conventions applied by the runner at load)",
+    "accel_input_unit": "g",
+    "lidar_scans": 423,
+    "imu_samples": 8633,
+    "imu_non_monotonic_stamps": 0,
+    "lidar_device_time_range_ns": [
+      765899815190,
+      808199302135
+    ],
+    "imu_device_time_range_ns": [
+      765900399560,
+      808199236640
+    ],
+    "first_scan_device_and_receipt_ns": [
+      765899815190,
+      1645463118118849630
+    ],
+    "last_scan_device_and_receipt_ns": [
+      808099453730,
+      1645463160315613793
+    ]
+  },
+  "point_fields": {
+    "x": {
+      "offset": 4,
+      "dtype": "f4"
+    },
+    "y": {
+      "offset": 8,
+      "dtype": "f4"
+    },
+    "z": {
+      "offset": 12,
+      "dtype": "f4"
+    },
+    "t": {
+      "offset": 0,
+      "dtype": "u4"
+    },
+    "intensity": {
+      "offset": 16,
+      "dtype": "u1"
+    }
+  }
+}
